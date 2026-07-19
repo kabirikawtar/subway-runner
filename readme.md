@@ -1,4 +1,4 @@
-# Subway Dash
+# Subway Runner
 
 Un runner infini inspiré de *Subway Surfers*, écrit en Python avec **pygame**.
 Esquive les trains, saute par-dessus les barrières, glisse sous les panneaux et
